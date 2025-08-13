@@ -1,6 +1,6 @@
 MAILTO=devnull@FreeBSD.org
 
-@reboot		/usr/sbin/daemon -cf lockf -s -t 0 /home/gitmir/gitmir-sync.lock /home/gitmir/gitmir-sync.sh
-*/10 * * * *	/usr/sbin/daemon -cf lockf -s -t 0 /home/gitmir/gitmir-sync.lock /home/gitmir/gitmir-sync.sh
+@reboot		/usr/sbin/daemon -cf lockf -s -t 0 /home/gitmir/gitmir-sync.lock /home/gitmir/freebsd-gitmir/gitmir-sync.sh
+*/10 * * * *	/usr/sbin/daemon -cf lockf -s -t 0 /home/gitmir/gitmir-sync.lock /home/gitmir/freebsd-gitmir/gitmir-sync.sh
 
-1 * * * *	/usr/sbin/daemon -cf lockf -s -t 0 /home/gitmir/gitmir-maintenance.lock /home/gitmir/gitmir-maintenance.sh
+1 * * * *	/usr/sbin/daemon -cf lockf -s -t 0 /home/gitmir/gitmir-maintenance.lock /home/gitmir/freebsd-gitmir/gitmir-maintenance.sh
